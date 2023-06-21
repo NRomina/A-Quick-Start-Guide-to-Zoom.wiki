@@ -1,3 +1,4 @@
+
 # A Quick Start Guide to Zoom
 ## Concepts:
 ### What is Zoom?
@@ -13,6 +14,12 @@ You can join a meeting without signing in or signing in using a Zoom account, Go
 ### How to Run a Zoom Meeting?
 1- Start the app.
 
-2- Click on the **New Meeting** icon. 
+2- Click on the **New Meeting** dropdown menu. 
 
 3- Scroll down and click on your ID number. Choose the **Copy Invitation** option.
+
+
+![Pic 1](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/91817199-ed62-4b25-afa9-4b8128923b4b)
+Once you have copied the invitation, you can share it with the participants to the meeting.
+
+4- Hit the **New Meeting** icon to start the meeting.
