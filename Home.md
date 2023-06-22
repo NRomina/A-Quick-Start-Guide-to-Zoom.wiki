@@ -38,6 +38,14 @@ You have created and started a Zoom meeting.
 | 1 | View | Opens a dropdown menu with different view options. |
 | 2 | Mute | Allows you to mute and unmute yourself during a meeting. Also opens a dropdown menu with different microphone, speaker and audio settings. |
 | 3 | Stop Video | Stops and starts video from your screen. Includes a dropdown menu with video options. |
-
-
+| 4 | Security | Opens a dropdown menu with controls that allow the host or co-host to enable or disable options to secure and minimize disruption during the meeting. |
+| 5 | Participants | Shows the number of participants in the meeting and opens a dropdown menu with options to invite participants. |
+| 6 | Chat | Opens a chat in which you can reach one particular participant or every participant in the meeting. |
+| 7 | Share Screen | Allows you to share content from your screen. Includes a dropdown menu with settings for allowing participants to share their screens. |
+| 8 | Record | Records the Zoom meeting. |
+| 9 | Breakout Rooms | Splits your Zoom meeting in up to 50 separate sessions. |
+| 10 | Reactions | Shows reaction emojis next to your picture in the main view screen. |
+| 11 | Apps | Shows a menu with the different apps supported by the premium version of Zoom. Also opens a dropdown menu with collaboration options. |
+| 12 | Whiteboards | Opens a window with controls to open a new whiteboard or stored whiteboards. Includes a dropdown menu with advanced sharing options. |
+| 13 | End | Finishes the Zoom meeting. |
 
