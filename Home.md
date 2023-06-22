@@ -23,3 +23,4 @@ You can join a meeting without signing in or signing in using a Zoom account, Go
 Once you have copied the invitation, you can share it with the participants to the meeting.
 
 4- Hit the **New Meeting** icon to start the meeting.
+![Pic 2](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/928bfcaa-8cd5-4a48-9dd3-98407d46cbc0)
