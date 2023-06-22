@@ -30,7 +30,14 @@ Once you have copied the invitation, you can share it with the participants to t
 You have created and started a Zoom meeting.
 
 ## Reference:
-### Components of a Zoom meeting main view
+### Features of a Zoom meeting main view
+![Pic 5](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/f41edee8-60a1-49da-abfe-0b085153c14c)
+
+| **Number** | **Features** | **Description** |
+ --- | --- | ---
+| 1 | View | Opens a dropdown menu with different view options. |
+| 2 | Mute | Allows you to mute and unmute yourself during a meeting. Also opens a dropdown menu with different microphone, speaker and audio settings. |
+| 3 | Stop Video | Stops and starts video from your screen. Includes a dropdown menu with video options. |
 
 
 
