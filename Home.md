@@ -50,6 +50,11 @@ You have created and started a Zoom meeting.
 | 13 | End | Finishes the Zoom meeting. |
 ### How to share your screen in Zoom using the basic options?
 1- Clic on the **Share Screen icon.**
-![Pic 6](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/5212b248-3a9c-408b-8b3f-01775c2b7c7f)
+![Pic 6](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/d4973812-ebdd-460a-ae92-708545fd9fc3)
 2- A window pops up with the different window screens (whiteboard, screen from iPhone/iPad, and the screens that are opened in your computer) you can share. 
 3- Choose the screen you want to share then hit **Share. **
+![Pic 7](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/5a286edb-ec49-4261-863e-e81a5bb5bbd9)
+### Result:
+You share your screen and you provide a visual aid for your presentation.
+![Pic 8](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/d8daae72-5202-4560-8124-56746c58279c)
+
