@@ -25,6 +25,12 @@ Once you have copied the invitation, you can share it with the participants to t
 4- Hit the **New Meeting** icon to start the meeting.
 ![Pic 2](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/928bfcaa-8cd5-4a48-9dd3-98407d46cbc0)
 5- Once in the meeting, click on Join with Computer Audio to enable your microphone:
+![Pic 4](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/504d7e93-eef6-4238-9caf-3e37d24efd34)
+### Result:
+You have created and started a Zoom meeting.
+
+## Reference:
+### Components of a Zoom meeting main view
 
 
 
