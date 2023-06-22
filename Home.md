@@ -5,7 +5,7 @@
 Zoom is a video conferencing platform that can be used through a computer desktop or mobile app, and allows users to connect online for video conference meetings, webinars and live chat.
 ### What is a Zoom Meeting?
 A Zoom Meeting refers to a video conferencing meeting that's hosted using Zoom. You can join these meetings via a webcam or phone.
-### What are Breakup Rooms in Zoom?
+### What are Breakout Rooms in Zoom?
 Breakout rooms are sessions that are split off from the main Zoom meeting. They allow the participants to meet in smaller groups, and are completely isolated in terms of audio and video from the main session. 
 ## Prerequisites:
 The desktop app, which offers the best experience, is available for Windows and macOS. Make sure the app is set up in your computer. 
@@ -48,4 +48,6 @@ You have created and started a Zoom meeting.
 | 11 | Apps | Shows a menu with the different apps supported by the premium version of Zoom. Also opens a dropdown menu with collaboration options. |
 | 12 | Whiteboards | Opens a window with controls to open a new whiteboard or stored whiteboards. Includes a dropdown menu with advanced sharing options. |
 | 13 | End | Finishes the Zoom meeting. |
+### How to share your screen in Zoom?
+1- 
 
