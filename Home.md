@@ -20,12 +20,15 @@ You can join a meeting without signing in or signing in using a Zoom account, Go
 
 
 ![Pic 1](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/91817199-ed62-4b25-afa9-4b8128923b4b)
+
 Once you have copied the invitation, you can share it with the participants to the meeting.
 
 4- Hit the **New Meeting** icon to start the meeting.
 ![Pic 2](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/928bfcaa-8cd5-4a48-9dd3-98407d46cbc0)
-5- Once in the meeting, click on Join with Computer Audio to enable your microphone:
+
+5- Once in the meeting, click on **Join with Computer Audio** to enable your microphone:
 ![Pic 4](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/504d7e93-eef6-4238-9caf-3e37d24efd34)
+
 ### Result:
 You have created and started a Zoom meeting.
 
@@ -49,12 +52,18 @@ You have created and started a Zoom meeting.
 | 12 | Whiteboards | Opens a window with controls to open a new whiteboard or stored whiteboards. Includes a dropdown menu with advanced sharing options. |
 | 13 | End | Finishes the Zoom meeting. |
 ### How to share your screen in Zoom using the basic options?
-1- Clic on the **Share Screen icon.**
+1- Clic on the **Share Screen** icon.
 ![Pic 6](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/d4973812-ebdd-460a-ae92-708545fd9fc3)
+
 2- A window pops up with the different window screens (whiteboard, screen from iPhone/iPad, and the screens that are opened in your computer) you can share. 
-3- Choose the screen you want to share then hit **Share. **
+
+3- Choose the screen you want to share then hit **Share**.
+
 ![Pic 7](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/5a286edb-ec49-4261-863e-e81a5bb5bbd9)
 ### Result:
-You share your screen and you provide a visual aid for your presentation.
+You share your screen and you provide a visual aid for your presentation. While sharing, a sign appears on the top center of your screen, which indicates that you are sharing.
 ![Pic 8](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/d8daae72-5202-4560-8124-56746c58279c)
+
+### How to set up breakout rooms in Zoom?
+For queries, contact [nrominasaavedra@gmail.com](mailto:nrominasaavedra@gmail.com)
 
