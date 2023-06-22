@@ -48,6 +48,8 @@ You have created and started a Zoom meeting.
 | 11 | Apps | Shows a menu with the different apps supported by the premium version of Zoom. Also opens a dropdown menu with collaboration options. |
 | 12 | Whiteboards | Opens a window with controls to open a new whiteboard or stored whiteboards. Includes a dropdown menu with advanced sharing options. |
 | 13 | End | Finishes the Zoom meeting. |
-### How to share your screen in Zoom?
-1- 
-
+### How to share your screen in Zoom using the basic options?
+1- Clic on the **Share Screen icon.**
+![Pic 6](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/5212b248-3a9c-408b-8b3f-01775c2b7c7f)
+2- A window pops up with the different window screens (whiteboard, screen from iPhone/iPad, and the screens that are opened in your computer) you can share. 
+3- Choose the screen you want to share then hit **Share. **
