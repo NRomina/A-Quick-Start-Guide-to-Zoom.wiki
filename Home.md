@@ -34,6 +34,7 @@ You have created and started a Zoom meeting.
 
 ## Reference:
 ### Five Main Features of Zoom (Free Plan)
+
 ### Features of a Zoom meeting main view
 ![Pic 5](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/f41edee8-60a1-49da-abfe-0b085153c14c)
 
