@@ -65,5 +65,8 @@ You share your screen and you provide a visual aid for your presentation. While 
 ![Pic 8](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/d8daae72-5202-4560-8124-56746c58279c)
 
 ### How to set up breakout rooms in Zoom?
+1- Clic on the three three dots for additional options, then on **Breaout Rooms**.
+![Pict A 1](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/81b19033-2b89-43c5-aafb-ebf19ed212d2)
+1- A pop-up window will open for you to choose the number of rooms you want to create. Type the number, then hit 
 For queries, contact [nrominasaavedra@gmail.com](mailto:nrominasaavedra@gmail.com)
 
