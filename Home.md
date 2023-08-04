@@ -24,9 +24,11 @@ You can join a meeting without signing in or signing in using a Zoom account, Go
 Once you have copied the invitation, you can share it with the participants to the meeting.
 
 4- Hit the **New Meeting** icon to start the meeting.
+
 ![Pic 2](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/928bfcaa-8cd5-4a48-9dd3-98407d46cbc0)
 
 5- Once in the meeting, click on **Join with Computer Audio** to enable your microphone:
+
 ![Pic 4](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/504d7e93-eef6-4238-9caf-3e37d24efd34)
 
 ### Result:
@@ -34,6 +36,7 @@ You have created and started a Zoom meeting.
 
 ## Reference:
 ### Features of a Zoom meeting main view
+
 ![Pic 5](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/f41edee8-60a1-49da-abfe-0b085153c14c)
 
 | **Number** | **Features** | **Description** |
@@ -52,6 +55,7 @@ You have created and started a Zoom meeting.
 | 12 | Whiteboards | Opens a window with controls to open a new whiteboard or stored whiteboards. Includes a dropdown menu with advanced sharing options. |
 | 13 | End | Finishes the Zoom meeting. |
 ### How to share your screen in Zoom using the basic options?
+
 1- Clic on the **Share Screen** icon.
 ![Pic 6](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/d4973812-ebdd-460a-ae92-708545fd9fc3)
 
@@ -60,19 +64,28 @@ You have created and started a Zoom meeting.
 3- Choose the screen you want to share then hit **Share**.
 
 ![Pic 7](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/5a286edb-ec49-4261-863e-e81a5bb5bbd9)
+
 ### Result:
 You share your screen and you provide a visual aid for your presentation. While sharing, a sign appears on the top center of your screen, which indicates that you are sharing.
+
 ![Pic 8](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/d8daae72-5202-4560-8124-56746c58279c)
 
 ### How to set up breakout rooms in Zoom?
+
 1- Clic on the three three dots for additional options, then on **Breakout Rooms**.
 ![Pict A 1](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/81b19033-2b89-43c5-aafb-ebf19ed212d2)
+
 2- A pop-up window will open for you to choose the number of rooms you want to create. Type the number, hit **Assign automatically**, then **Create**. The **Assign automatically** option will randomly choose the participants for each room. 
+
 ![Pict B 1 (a)](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/52d93e3a-9a05-4717-892d-032908acd46f)
 3- Another pop-ip window will appear showing the number of rooms and the participants assigned to each of them. Next, clic on **Open All Rooms**.
+
 ![Pict C 1](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/48af7642-c66a-4da2-8c91-3521dbeb09c1)
+
 4- Whenever you want to end the separate sessions in the Zoom meeting, clic on **Close All Rooms**.
+
 ![Pict E 1](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/6be90d18-683f-48b7-be41-80e19a43404d)
+
 ### Result:
 You have created separate sessions in the Zoom meeting for the participants to work whatever the purpose.
 
