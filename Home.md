@@ -67,6 +67,16 @@ You share your screen and you provide a visual aid for your presentation. While 
 ### How to set up breakout rooms in Zoom?
 1- Clic on the three three dots for additional options, then on **Breaout Rooms**.
 ![Pict A 1](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/81b19033-2b89-43c5-aafb-ebf19ed212d2)
-1- A pop-up window will open for you to choose the number of rooms you want to create. Type the number, then hit 
+2- A pop-up window will open for you to choose the number of rooms you want to create. Type the number, hit **Assign automatically**, then **Create**. The **Assign automatically** option will randomly choose the participants for each room. 
+![Pict B 1 (a)](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/52d93e3a-9a05-4717-892d-032908acd46f)
+3- Another pop-ip window will appear showing the number of rooms and the participants assigned to each of them. Next, clic on **Open All Rooms**.
+![Pict C 1](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/48af7642-c66a-4da2-8c91-3521dbeb09c1)
+4- Whenever you want to end the separate sessions in the Zoom meeting, clic on **Close All Rooms**.
+![Pict E 1](https://github.com/NRomina/A-Quick-Start-Guide-to-Zoom/assets/135635382/6be90d18-683f-48b7-be41-80e19a43404d)
+### Result:
+You have created separate sessions in the Zoom meeting for the participants to work whatever the purpose.
+
+
+
 For queries, contact [nrominasaavedra@gmail.com](mailto:nrominasaavedra@gmail.com)
 
